@@ -5,12 +5,165 @@
 # category is any free-text theme; each distinct value automatically becomes
 # a filter tab on /news/. Current themes in use: Tropical Cyclone, Severe Convective Storm, Flood, Wildfire, Climate Modelling, Physical Risk Service Providers, Parametric Insurance, Reinsurance, Adaptation & Sustainability, General.
 
+- title: Anthropogenic control on solar-induced hydro-meteorological summer extremes
+  url: https://doi.org/10.5194/esd-17-1911-2026
+  source: Earth System Dynamics (ESD)
+  date: '2026-12-07'
+  category: Climate Modelling
+  summary: Anthropogenic control on solar-induced hydro-meteorological summer extremes Tobias Spiegl,
+    Norel Rimbu, Franziska Kappenberger, Xiaojie Hao, Wenjuan Huo, Stephan Thober, Ulrike Langematz, and
+    Gerrit Lohmann Earth Syst. Dynam., 17, 1911–1928, https://doi.org/10.5194/esd-17-1911-2026, 2026 Natural
+    sol
+- title: 'ODEM v1.1: a standalone dust emission model with interchangeable emission schemes and reanalysis
+    forcings'
+  url: https://doi.org/10.5194/gmd-19-11585-2026
+  source: Geoscientific Model Development (GMD)
+  date: '2026-12-07'
+  category: Climate Modelling
+  summary: 'ODEM v1.1: a standalone dust emission model with interchangeable emission schemes and reanalysis
+    forcings Metin Baykara Geosci. Model Dev., 19, 11585–11616, https://doi.org/10.5194/gmd-19-11585-2026,
+    2026 Dust storms affect air quality, climate and ecosystems, but models disagree on how much dust
+    le'
+- title: 'Upper reinsurance layers where cat bonds compete expected to see most softening at Jan 1: TD
+    Cowen'
+  url: https://www.artemis.bm/news/upper-reinsurance-layers-where-cat-bonds-compete-expected-to-see-most-softening-at-jan-1-td-cowen/?utm_source=rss&utm_medium=rss&utm_campaign=upper-reinsurance-layers-where-cat-bonds-compete-expected-to-see-most-softening-at-jan-1-td-cowen
+  source: Artemis.bm (ILS & Parametric)
+  date: '2026-12-07'
+  category: Parametric Insurance
+  summary: Following a recent field trip to Bermuda, analysts at TD Cowen have concluded from their discussions
+    on the island that upper layers of catastrophe towers, where catastrophe bonds compete most aggressively,
+    are expected to see the steepest property cat reinsurance rate softening at the upcoming Janu
+- title: U.S. Senate bill seeks tax-neutral domestic catastrophe bond and ILS issuance
+  url: https://www.artemis.bm/news/u-s-senate-bill-seeks-tax-neutral-domestic-catastrophe-bond-and-ils-issuance/?utm_source=rss&utm_medium=rss&utm_campaign=u-s-senate-bill-seeks-tax-neutral-domestic-catastrophe-bond-and-ils-issuance
+  source: Artemis.bm (ILS & Parametric)
+  date: '2026-12-07'
+  category: Parametric Insurance
+  summary: A new United States Senate bill has been introduced calling for the creation of a tax neutral
+    conduit for domestic issuance of catastrophe bonds and insurance-linked securities (ILS), with the
+    Catastrophe-Linked Assets and Securities Investment and Issuance Conduit (CLASIC) Act of 2026 now
+    heading t
+- title: 'UCITS cat bond funds deliver 8.37% average 2026 return by Nov 27th: Plenum Index'
+  url: https://www.artemis.bm/news/ucits-cat-bond-funds-deliver-8-37-average-2026-return-by-nov-27th-plenum-index/?utm_source=rss&utm_medium=rss&utm_campaign=ucits-cat-bond-funds-deliver-8-37-average-2026-return-by-nov-27th-plenum-index
+  source: Artemis.bm (ILS & Parametric)
+  date: '2026-12-07'
+  category: Parametric Insurance
+  summary: Catastrophe bond funds in the UCITS investment format had averaged an 8.37% return for the
+    year by November 27th, while the average rolling-twelve month return for the sector had declined again
+    in the last month, according to the Plenum CAT Bond UCITS Fund Indices. This Index of catastrophe
+    bond fun
+- title: NormanMax hires England as Active Underwriter for parametric Syndicate 3939
+  url: https://www.artemis.bm/news/normanmax-hires-england-as-active-underwriter-for-parametric-syndicate-3939/?utm_source=rss&utm_medium=rss&utm_campaign=normanmax-hires-england-as-active-underwriter-for-parametric-syndicate-3939
+  source: Artemis.bm (ILS & Parametric)
+  date: '2026-12-07'
+  category: Parametric Insurance
+  summary: NormanMax Insurance Holdings, the US based parametric insurance and reinsurance group, has
+    hired Joe England as the new Active Underwriter for its pure parametric global syndicate in the Lloyd’s
+    marketplace, NormanMax Syndicate 3939. England joined NormanMax earlier in 2026 as Chief Strategy
+    Officer
+- title: NC Farm Bureau aims to upsize Blue Ridge Re 2026-1 catastrophe bond to $600m
+  url: https://www.artemis.bm/news/nc-farm-bureau-aims-to-upsize-blue-ridge-re-2026-1-catastrophe-bond-to-600m/?utm_source=rss&utm_medium=rss&utm_campaign=nc-farm-bureau-aims-to-upsize-blue-ridge-re-2026-1-catastrophe-bond-to-600m
+  source: Artemis.bm (ILS & Parametric)
+  date: '2026-12-07'
+  category: Parametric Insurance
+  summary: The North Carolina Farm Bureau is aiming to upsize its latest catastrophe bond sponsorship,
+    with the target issuance size increased by 26% to now seek $600 million of reinsurance from the new
+    Blue Ridge Re Ltd. (Series 2026-1) cat bond, Artemis has learned. The North Carolina Farm Bureau returned
+    to
+- title: QBE returns for third Bridge Street Re catastrophe bond, with $400m Series 2027-1
+  url: https://www.artemis.bm/news/qbe-returns-for-third-bridge-street-re-catastrophe-bond-with-400m-series-2027-1/?utm_source=rss&utm_medium=rss&utm_campaign=qbe-returns-for-third-bridge-street-re-catastrophe-bond-with-400m-series-2027-1
+  source: Artemis.bm (ILS & Parametric)
+  date: '2026-12-07'
+  category: Parametric Insurance
+  summary: QBE Insurance Group, the Australia headquartered global insurance and reinsurance company,
+    is back in the catastrophe bond marker for its third sponsorship in two years, with a Bridge Street
+    Re Ltd. (Series 2027-1) issuance targeting $400 million of North American hurricane and earthquake
+    protection
+- title: 'Human judgement and personal relationships remain central as AI reshapes claims: TMK'
+  url: https://www.reinsurancene.ws/human-judgement-and-personal-relationships-remain-central-as-ai-reshapes-claims-tmk/
+  source: Reinsurance News
+  date: '2026-12-07'
+  category: Reinsurance
+  summary: Insurance brokers expect technology to play an increasingly significant role in the claims
+    process over the next decade, but believe human judgement and personal relationships will remain essential,
+    according to research by Tokio Marine Kiln (TMK), a specialist international insurance and reinsuranc
+- title: RT Specialty names Leah Ohodnicki President of Carrier Relations
+  url: https://www.reinsurancene.ws/rt-specialty-names-leah-ohodnicki-president-of-carrier-relations/
+  source: Reinsurance News
+  date: '2026-12-07'
+  category: Reinsurance
+  summary: RT Specialty, the wholesale insurance brokerage arm of international specialty insurance group
+    Ryan Specialty, has appointed Leah Ohodnicki as President of Carrier Relations, expanding her responsibilities
+    within the business. The company confirmed that Ohodnicki, who has been part of RT Specialty s
+- title: 'Downside risk to P&C reinsurance rates at 1/1 2027: RBC Capital Markets'
+  url: https://www.reinsurancene.ws/downside-risk-to-pc-reinsurance-rates-at-1-1-2027-rbc-capital-markets/
+  source: Reinsurance News
+  date: '2026-12-07'
+  category: Reinsurance
+  summary: RBC Capital Markets’ main takeaway from hosting investor meetings with a range of global insurers
+    in London was that there is some risk of downside to property and casualty pricing at the upcoming
+    1 January 2027 reinsurance renewals. RBC Capital Markets reported that the tone of the meetings was
+    cau
+- title: Miller adds Matthew Grice as Director, Mergers Acquisitions & Strategic Solutions
+  url: https://www.reinsurancene.ws/miller-adds-matthew-grice-as-director-mergers-acquisitions-strategic-solutions/
+  source: Reinsurance News
+  date: '2026-12-07'
+  category: Reinsurance
+  summary: 'Miller, an independent specialist insurance and reinsurance broker, has appointed Matthew
+    Grice as a Director in its Mergers Acquisitions & Strategic Solutions (MASS) team. The appointment
+    aligns with the broker’s long-term strategy to accelerate market growth. Grice has over a decade of
+    experience '
+- title: 'Canadian personal auto and property premium rates see yoy increase across all provinces: Applied
+    Systems'
+  url: https://www.reinsurancene.ws/canadian-personal-auto-and-property-premium-rates-see-yoy-increase-across-all-provinces-applied-systems/
+  source: Reinsurance News
+  date: '2026-12-07'
+  category: Reinsurance
+  summary: Canadian personal lines insurance rates continue to increase in the third quarter of 2026,
+    with both personal auto and personal property posting notable year over year and quarter over quarter
+    gains across nearly every province, according to the latest Applied Rating Index, released by Applied
+    Syste
+- title: Willis Re appoints Lisa Renton-Ahmadi as Head of Specialty and International Analytics
+  url: https://www.reinsurancene.ws/willis-re-appoints-lisa-renton-ahmadi-as-head-of-specialty-and-international-analytics/
+  source: Reinsurance News
+  date: '2026-12-07'
+  category: Reinsurance
+  summary: Willis Re, a global reinsurance broking and advisory business, has appointed Lisa Renton-Ahmadi
+    as Head of Specialty and International Analytics, bringing almost 20 years of insurance and reinsurance
+    experience to the company. Renton-Ahmadi has held positions across the insurance and reinsurance sec
+- title: 'Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100'
+  url: https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100
+  source: Carbon Brief
+  date: '2026-12-07'
+  category: Adaptation & Sustainability
+  summary: 'More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed
+    by coral reefs – could be… The post Sea level rise: At least one-third of land on tropical atolls
+    to ‘become unsafe’ by 2100 appeared first on Carbon Brief.'
+- title: Climate Resilience Starts with Farmers, but We Cannot Build It Alone - Business Fights Poverty
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE1MV29kbnVmdkF0aF93X1Eta1FzeEc5aTRoMHVDWnJ5UnZaZkxvdVo3ZTRrcS03UkE0NFFrUURyOXZTcm1kTDk0NXg0UkUwNTM2WEdpVGZBNU91N1ZWUHE2WUEwc09pQ2JTeS1IRUpnTERqNTA?oc=5
+  source: 'Google News: Adaptation & Resilience'
+  date: '2026-12-07'
+  category: Adaptation & Sustainability
+  summary: Climate Resilience Starts with Farmers, but We Cannot Build It Alone Business Fights Poverty
+- title: Kenya calls for stronger building safety regulations and climate-resilient infrastructure - Tech
+    Review Africa
+  url: https://news.google.com/rss/articles/CBMixwFBVV95cUxQUWQ5OTMxSndxTkQ1Z3FEM2lqVzZTZ0k3alQtcEZ0RmswZzhYLVdZNFlKZnZKeGZtMXpWSWdEZGl5UUhqN3RSSkRGLVhXT1NzY0xUMnVQdVhqbng5Wi1wMHdjX3EySm5sRWQ2akVZOTFvaDJ2LXRSdXhKenpidHB1V1JuaVIzbHI2b0w5M0hKdFoySUUwbTJGaC04Zm94OHpKM25qeXRzMW9TZUNqcGp4SlhPcENVRGRabXVJdGJUOTcwREpZSmxn?oc=5
+  source: 'Google News: Adaptation Policy'
+  date: '2026-12-07'
+  category: Adaptation & Sustainability
+  summary: Kenya calls for stronger building safety regulations and climate-resilient infrastructure Tech
+    Review Africa
 - title: COP31 and Bangladesh’s growing climate finance dilemma - The Daily Star
   url: https://news.google.com/rss/articles/CBMirgFBVV95cUxPVW5DTFQ0S3pTa2p2WlZkaDRQUS1PQnVwWk1HU2t2bFFzTy02RE1USHlOYjdRQlNZdmhWNWRkSXFCemNILWprUEpNVGliQmdUb3hoTlVpSUkweEUyaGV5RUFNNG85RWRiS3BRbGRGdmE3eEpUalBOaXQyNlRuTzJqNUlDdU5LYmNWTjBCVHlhSV85aGV0aDc4THR2V3gzMXR0UlMwRW9NUUpTWkFNZVE?oc=5
   source: 'Google News: Adaptation & Resilience'
   date: '2026-12-05'
   category: Adaptation & Sustainability
   summary: COP31 and Bangladesh’s growing climate finance dilemma The Daily Star
+- title: 'Facing Reality: Health Needs a Place in Climate Adaptation Finance - Global Green Growth Institute'
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxQSV9KbGRMLWFYMkxicV9iMlB2cTFDbS1xdUFZR2NWU3EtcnVYRWVlSldqWWgtbmxDa3ZzZDBmdWwydkFsaGhUc1VCN0tZX20xcHJPcXpZYkNvb3NYN3ZQUGJHSnJVNGZFTU15blJXMGtlbVMyZi02aGhwajl0bzVNOEZhWDRMSEFFclFnUkNIOGZRcE12dERPVjVPVlgtQQ?oc=5
+  source: 'Google News: Adaptation & Resilience'
+  date: '2026-12-04'
+  category: Adaptation & Sustainability
+  summary: 'Facing Reality: Health Needs a Place in Climate Adaptation Finance Global Green Growth Institute'
 - title: Rapid soil moisture swings emerge as a constraint on terrestrial ecosystem productivity
   url: https://www.nature.com/articles/s41558-026-02819-2
   source: Nature Climate Change
@@ -144,6 +297,14 @@
   summary: We are delighted to announce the first expert speakers for our next catastrophe bond and insurance-linked
     securities (ILS) market conference today. As year-end rapidly nears our Artemis ILS NYC 2027 conference
     will come around fast, so please reserve your place now and take advantage of the Early Bi
+- title: ClimateSET, the C3S and European Investment Bank app for climate hazard screening - Copernicus
+    Climate
+  url: https://news.google.com/rss/articles/CBMipAFBVV95cUxQbVdtTGVlSVh1NWRxSGxCWEtqS25SSGw3Yk80TWg4RnlOZWp5dHJmMXVsOS1YWkxCLWx3WThJNDhBTW5nY2t5aVVpWmZFRUtZWUR0SXhkY0lkUUJaSTVvRUgwZXhoR1VRckVtWUd4bzVzMkhQdF96NnpTZGVLOXd5dnZwaEJrWGxySF9sS1htRS1NWnZYU09mWWRwaGRHUWZhbnVUYQ?oc=5
+  source: 'Google News: Adaptation & Resilience'
+  date: '2026-12-02'
+  category: Adaptation & Sustainability
+  summary: ClimateSET, the C3S and European Investment Bank app for climate hazard screening Copernicus
+    Climate
 - title: Warmer oceans and wetter monsoon
   url: https://www.nature.com/articles/s41558-026-02840-5
   source: Nature Climate Change
