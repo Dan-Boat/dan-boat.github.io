@@ -5,6 +5,189 @@
 # category is any free-text theme; each distinct value automatically becomes
 # a filter tab on /news/. Current themes in use: Tropical Cyclone, Severe Convective Storm, Flood, Wildfire, Climate Modelling, Physical Risk Service Providers, Parametric Insurance, Reinsurance, Adaptation & Sustainability, General.
 
+- title: 'Flood nowcasting based on deep learning and radar rainfall estimates: A reliable and efficient
+    framework for diverse flood regimes'
+  url: https://doi.org/10.5194/nhess-26-6393-2026
+  source: Natural Hazards and Earth System Sciences (NHESS)
+  date: '2026-12-09'
+  category: Climate Modelling
+  summary: 'Flood nowcasting based on deep learning and radar rainfall estimates: A reliable and efficient
+    framework for diverse flood regimes Jiawei Hou, Wendy Sharples, Jayaram Pudashine, Mandi Thran, Carlos
+    Velasco-Forero, Paul Fox-Hughes, Elisabetta Carrara, and Holger R. Maier Nat. Hazards Earth Syst.
+    Sci.'
+- title: 'MCSeg (v1.0): a deep learning framework for long-term  large-scale mesoscale convective systems
+    identification and precipitation event analysis'
+  url: https://doi.org/10.5194/gmd-19-11673-2026
+  source: Geoscientific Model Development (GMD)
+  date: '2026-12-09'
+  category: Climate Modelling
+  summary: 'MCSeg (v1.0): a deep learning framework for long-term large-scale mesoscale convective systems
+    identification and precipitation event analysis Peng Li, Zhanao Huang, Yongqiang Yu, Xi Wu, Xiaomeng
+    Huang, and Xiaojie Li Geosci. Model Dev., 19, 11673–11695, https://doi.org/10.5194/gmd-19-11673-2026,
+    20'
+- title: Dynamics of subtropical buoyancy anomalies and heatwave-like circulation responses in the intermediate-complexity
+    atmospheric model Aeolus 2.0
+  url: https://doi.org/10.5194/gmd-19-11651-2026
+  source: Geoscientific Model Development (GMD)
+  date: '2026-12-09'
+  category: Climate Modelling
+  summary: Dynamics of subtropical buoyancy anomalies and heatwave-like circulation responses in the intermediate-complexity
+    atmospheric model Aeolus 2.0 Sullyandro O. Guimarães, Masoud Rostami, and Stefan Petri Geosci. Model
+    Dev., 19, 11651–11672, https://doi.org/10.5194/gmd-19-11651-2026, 2026 This study use
+- title: 'UKCM2-LL: a new low-resolution GC5 configuration with constrained climate sensitivity – methodology
+    and development'
+  url: https://doi.org/10.5194/gmd-19-11697-2026
+  source: Geoscientific Model Development (GMD)
+  date: '2026-12-09'
+  category: Climate Modelling
+  summary: 'UKCM2-LL: a new low-resolution GC5 configuration with constrained climate sensitivity – methodology
+    and development John W. Rostron, Alejandro Bodas-Salcedo, David M. H. Sexton, Colin G. Jones, Edward
+    W. Blockley, Till Kuhlbrodt, Jane P. Mulcahy, Tamzin E. Palmer, Saloua Peatier, Mark A. Ringer, Ste'
+- title: 'Insurers urged to use soft market to future-proof against SCS volatility: Demex’s Coleman'
+  url: https://www.artemis.bm/news/insurers-urged-to-use-soft-market-to-future-proof-against-scs-volatility-demexs-coleman/?utm_source=rss&utm_medium=rss&utm_campaign=insurers-urged-to-use-soft-market-to-future-proof-against-scs-volatility-demexs-coleman
+  source: Artemis.bm (ILS & Parametric)
+  date: '2026-12-09'
+  category: Parametric Insurance
+  summary: Despite a softening property catastrophe market and a five-year low in broader cat losses,
+    insurer demand for severe convective storm (SCS) protection remains elevated. While reinsurers are
+    still keeping retention locked at 2023 levels rather than “diving back in” to frequency risk, primary
+    carriers
+- title: 'Cat bond market has demonstrated “robust liquidity” over past 30 years: Plenum’s Grieger'
+  url: https://www.artemis.bm/news/cat-bond-market-has-demonstrated-robust-liquidity-over-past-30-years-plenums-grieger/?utm_source=rss&utm_medium=rss&utm_campaign=cat-bond-market-has-demonstrated-robust-liquidity-over-past-30-years-plenums-grieger
+  source: Artemis.bm (ILS & Parametric)
+  date: '2026-12-09'
+  category: Parametric Insurance
+  summary: The catastrophe bond market has demonstrated robust liquidity over the past 30 years, driven
+    by the structural characteristics of the asset class’s underlying reinsurance model, such as its buy-and-hold
+    nature, which has helped set the market apart from other capital market segments, according to Da
+- title: Abu Dhabi regulator committed to development of local insurance-linked securities market
+  url: https://www.artemis.bm/news/abu-dhabi-regulator-committed-to-development-of-local-insurance-linked-securities-market/?utm_source=rss&utm_medium=rss&utm_campaign=abu-dhabi-regulator-committed-to-development-of-local-insurance-linked-securities-market
+  source: Artemis.bm (ILS & Parametric)
+  date: '2026-12-09'
+  category: Parametric Insurance
+  summary: Abu Dhabi’s financial regulator has said it is committed to developing an insurance-linked
+    securities (ILS) market locally, with plans for a sidecar structure remaining a focus, as well as
+    eventual regulations to support other ILS instruments being locally issued, including catastrophe
+    bonds. Almost
+- title: Allianz gets up to $231m investment from T&D for Sconset Re II life reinsurance sidecar
+  url: https://www.artemis.bm/news/allianz-gets-up-to-231m-investment-from-td-for-sconset-re-ii-life-reinsurance-sidecar/?utm_source=rss&utm_medium=rss&utm_campaign=allianz-gets-up-to-231m-investment-from-td-for-sconset-re-ii-life-reinsurance-sidecar
+  source: Artemis.bm (ILS & Parametric)
+  date: '2026-12-09'
+  category: Parametric Insurance
+  summary: Insurance giant Allianz is set to receive an investment commitment of up to $231 million (approximately
+    JPY 37.1 billion) from Japanese group T&A Holdings to support the insurers newly established Sconset
+    Re II life and annuity reinsurance sidecar. We reported back in September that Allianz appeared
+- title: Liberty Mutual secures upsized $350m Mystic Re cat bond at below guidance pricing
+  url: https://www.artemis.bm/news/liberty-mutual-secures-upsized-350m-mystic-re-cat-bond-at-below-guidance-pricing/?utm_source=rss&utm_medium=rss&utm_campaign=liberty-mutual-secures-upsized-350m-mystic-re-cat-bond-at-below-guidance-pricing
+  source: Artemis.bm (ILS & Parametric)
+  date: '2026-12-09'
+  category: Parametric Insurance
+  summary: US insurance giant Liberty Mutual has now successfully priced and secured an upsized $350 million
+    of indemnity based, multi-peril catastrophe reinsurance protection from the capital markets through
+    its new Mystic Re IV Ltd. (Series 2027-1) catastrophe bond, Artemis can report. Liberty Mutual returne
+- title: AmFam targets further price reduction for $275m Four Lakes Re 2026-1 cat bond
+  url: https://www.artemis.bm/news/amfam-targets-further-price-reduction-for-275m-four-lakes-re-2026-1-cat-bond/?utm_source=rss&utm_medium=rss&utm_campaign=amfam-targets-further-price-reduction-for-275m-four-lakes-re-2026-1-cat-bond
+  source: Artemis.bm (ILS & Parametric)
+  date: '2026-12-09'
+  category: Parametric Insurance
+  summary: American Family Mutual Insurance Company (AmFam) remains on-track to secure its targeted $275
+    million of multi-peril US catastrophe reinsurance protection from the new Four Lakes Re Ltd. (Series
+    2026-1) cat bond issuance, but for a second time the insurer is looking to reduce the pricing a little
+    fu
+- title: Demex reports growing demand for SCS agg reinsurance among US insurers
+  url: https://www.reinsurancene.ws/demex-reports-growing-demand-for-scs-agg-reinsurance-among-us-insurers/
+  source: Reinsurance News
+  date: '2026-12-09'
+  category: Reinsurance
+  summary: Seven in ten US insurers are considering additional reinsurance protection against severe convective
+    storm (SCS) losses, with annual aggregate cover emerging as a potential option for their next renewal,
+    according to new research from Demex, a US-based insurtech and weather risk analytics company. T
+- title: Rokstone strengthens US Financial Lines proposition with launch of primary E&O cover
+  url: https://www.reinsurancene.ws/rokstone-strengthens-us-financial-lines-proposition-with-launch-of-primary-eo-cover/
+  source: Reinsurance News
+  date: '2026-12-09'
+  category: Reinsurance
+  summary: Rokstone, the international specialty re/insurance managing general agent (MGA), has expanded
+    its US Financial Lines business with the introduction of primary Errors & Omissions (E&O) insurance,
+    offering limits of up to USD $5 million. The launch builds on the division’s excess-only underwriting
+    ope
+- title: STL Partners and Howden report four in five data centre leaders lack delay cover
+  url: https://www.reinsurancene.ws/stl-partners-and-howden-report-four-in-five-data-centre-leaders-lack-delay-cover/
+  source: Reinsurance News
+  date: '2026-12-09'
+  category: Reinsurance
+  summary: A new report from STL Partners, commissioned by Foresight Works, an AI-powered project intelligence
+    company focused on helping developers identify and manage project delivery risks, has found that most
+    data centre leaders believe their existing contracts and insurance arrangements provide insufficie
+- title: Xceedance appoints Nagpal as its new CTO and Acharya as Chief Product Officer
+  url: https://www.reinsurancene.ws/xceedance-appoints-nagpal-as-its-new-cto-and-acharya-as-chief-product-officer/
+  source: Reinsurance News
+  date: '2026-12-09'
+  category: Reinsurance
+  summary: Xceedance, a global provider of AI-driven business solutions for the insurance industry, has
+    announced two new appointments, Vikas Acharya and Praveen Nagpal as Chief Product Officer and Chief
+    Technology Officer, respectively. Both previously held longstanding leadership roles within ChainThat,
+    a gr
+- title: Stone Point Credit to acquire majority stake in insurance-focused asset manager AAM
+  url: https://www.reinsurancene.ws/stone-point-credit-to-acquire-majority-stake-in-insurance-focused-asset-manager-aam/
+  source: Reinsurance News
+  date: '2026-12-09'
+  category: Reinsurance
+  summary: Stone Point Credit, the credit platform of alternative investment manager Stone Point Capital
+    LLC, has agreed to acquire a majority stake in Asset Allocation & Management Company, LLC (AAM), an
+    insurance-focused fixed-income manager. The stake will be acquired from Securian Financial, with AAM’s
+    man
+- title: S Insurance AS launches marine and specialty reinsurance department, led by Andy Gladwin
+  url: https://www.reinsurancene.ws/s-insurance-as-launches-marine-and-specialty-reinsurance-department-led-by-andy-gladwin/
+  source: Reinsurance News
+  date: '2026-12-09'
+  category: Reinsurance
+  summary: S Insurance AS, a Bergen-headquartered marine MGA part of the Optio Group, has launched a new
+    long term binder to underwrite reinsurance business under the name of S Re. S Insurance has also announced
+    the appointment of Andy Gladwin as Underwriting Head of Marine & Specialty Reinsurance. In this rol
+- title: World Bank Group, Munich Re and Volkswagen Group Leaders Headline First Speakers for ClimateTech
+    Connect 2027 - The Tech Outlook
+  url: https://news.google.com/rss/articles/CBMi6gFBVV95cUxORGtyUnRFRTZjUnNNbmJRcFZXcUprVmtGY192V0FqaU5QbHg2aGRmcTNGcnF1UThSS2RXeHFudkN6SGlwTjk4bUVDTVhWVy1DclF5NEU4YlNIdXBCTTNhQzlUdHc4aDdSeWhjZWE5S0RoYkJhZUpUN0lCUzZKdVhUQ3ptVXpVTW9pVVdGLUctajVHSUNZdTJFUkYtZUxfTUVYYWVoZ0cyeUU4dnVNSkQwS2dZNGItRGxjcFpaUWh5OUxPdmFwTl9lek1NbVVJWWY3ZDVOY2l2WXBPLXQ4bFlreEVyUm5zTEprUmc?oc=5
+  source: 'Google News: RiskThinking.AI'
+  date: '2026-12-09'
+  category: Physical Risk Service Providers
+  summary: World Bank Group, Munich Re and Volkswagen Group Leaders Headline First Speakers for ClimateTech
+    Connect 2027 The Tech Outlook
+- title: Scotland commits £5.1bn to climate action, including flood resilience funding - Water Magazine
+  url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNVhlQVRLYlZvUGJZbnplTHN6NWowMnA3QTc5UnJxMkczV3huRW13UmlrZ0JwUnVOU0NuSUJxWlJXT0VZNmZfaDZFaFZZYXJ4Wk5uWUNseWt2SzFocjhGMi1NeXZRano4SGdON01KNmFHUHc4OFk5UWxhNjQwZVdKcU9jVjRmQmYzQ2VmLUVFZHFwNEpFWUZrYzMyOGduY0FtVDZORzd4c3VmbHM4UHBabDZwbW5PUHBhQUln?oc=5
+  source: 'Google News: Adaptation & Resilience'
+  date: '2026-12-09'
+  category: Adaptation & Sustainability
+  summary: Scotland commits £5.1bn to climate action, including flood resilience funding Water Magazine
+- title: Climate resilient infrastructure must be the new municipal agenda - thenational.co.za
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxPWE9EVmo2RkZpMXBLb1VoM2xrcVd2NVhNNHFpQTFPODZTbDRnTmdzNDBSM3VnNGxyNFlmVEVBY2RQdDdrSzhiMV9jTFVPc1V0UnI0ZnpsbXE5NzFUVGNCa3RxU2ZPUDZhbHo1OU44U1dyMTU4bGRhTHVnd3dPUnNucjZnRFpHQ3BfcldIMWlMbk85eV9QRUdZSWJoTTZ4MVV3cFl3MHMzZVJlZFVNNi1hZA?oc=5
+  source: 'Google News: Adaptation Policy'
+  date: '2026-12-09'
+  category: Adaptation & Sustainability
+  summary: Climate resilient infrastructure must be the new municipal agenda thenational.co.za
+- title: 'Brief communication: Contextualizing the September 2024 extreme precipitation in Austria within
+    the climatological record'
+  url: https://doi.org/10.5194/nhess-26-6385-2026
+  source: Natural Hazards and Earth System Sciences (NHESS)
+  date: '2026-12-08'
+  category: Climate Modelling
+  summary: 'Brief communication: Contextualizing the September 2024 extreme precipitation in Austria within
+    the climatological record Sebastian Lehner, Harald Schellander, Theresa Schellander-Gorgas, Matthias
+    Schlögl, and Klaus Haslinger Nat. Hazards Earth Syst. Sci., 26, 6385–6391, https://doi.org/10.5194/nhes'
+- title: 'Resilience4Ports: Climate adaptation and resilience must go hand in hand with the net-zero transition
+    - safety4sea'
+  url: https://news.google.com/rss/articles/CBMixgFBVV95cUxQaDRrS3BjdUI3YmhNRUU2bFRjRFZsR25QWG93RU5HaEpfUFU1bHd3aVcxSll4N2pBWlc2QVRjQkN5dDAyVXlqcHg4Z3JIWC14TGE3SVRiQS04VlFYa0gxUzFmSGx6ZktEcjZ5VTgxVkg3cWVCbWdaUHlPT3MtLU9hZ19uS2QyZDNQbm56SHhVTDVRcGwzZm0xNXd1aWwtSDZnc0c4Rk5OZ0RBcjhwVWRUd1FxV0o1UHF0bmJWZmg4WFUtYkRPR2c?oc=5
+  source: 'Google News: Adaptation & Resilience'
+  date: '2026-12-08'
+  category: Adaptation & Sustainability
+  summary: 'Resilience4Ports: Climate adaptation and resilience must go hand in hand with the net-zero
+    transition safety4sea'
+- title: IFC issues SEK 1 bn green bond to finance climate resilience projects - Beinsure
+  url: https://news.google.com/rss/articles/CBMigAFBVV95cUxOUnVNM2huMVNjSU1VZFZIS0MyZnIwZDIwVWM2cW96NjAxTDdSZG1YNThWb1FKWWwxMEpidkNQRWZzbDRxTUVqWk0zYldvUUR5SHMxeU0yUUpheTJiWTBhVjFOQnozZktnQTJfSy0teHdkb2lIY2ktc2JfTjdka1ZwUw?oc=5
+  source: 'Google News: Adaptation & Resilience'
+  date: '2026-12-08'
+  category: Adaptation & Sustainability
+  summary: IFC issues SEK 1 bn green bond to finance climate resilience projects Beinsure
 - title: Anthropogenic control on solar-induced hydro-meteorological summer extremes
   url: https://doi.org/10.5194/esd-17-1911-2026
   source: Earth System Dynamics (ESD)
@@ -158,6 +341,12 @@
   date: '2026-12-05'
   category: Adaptation & Sustainability
   summary: COP31 and Bangladesh’s growing climate finance dilemma The Daily Star
+- title: How investors can put capital to work addressing water risk - S&P Global
+  url: https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ0xkcGRsRTc3cmliNEwxUFVLUWJmczYzUkZEYkxvYzZ4SzUtQzYyWDhsckxTZlhxMGlMQlM1VnRPRHFwQk1qYWZHa0JJc2VYLWJDb3ZMNzJfNHo1eGIxclVkazRmeUVNX3dwUVRNSkRHamJ6OWNzamZ5cWpTVUxmN0wyUUFTT1FXY2U0MFZBNi1PeThkckVJd2d3b2xsSTRXMUp5cTBmTmJ4YXAyS3c?oc=5
+  source: 'Google News: S&P Global Sustainable1'
+  date: '2026-12-04'
+  category: Physical Risk Service Providers
+  summary: How investors can put capital to work addressing water risk S&P Global
 - title: 'Facing Reality: Health Needs a Place in Climate Adaptation Finance - Global Green Growth Institute'
   url: https://news.google.com/rss/articles/CBMingFBVV95cUxQSV9KbGRMLWFYMkxicV9iMlB2cTFDbS1xdUFZR2NWU3EtcnVYRWVlSldqWWgtbmxDa3ZzZDBmdWwydkFsaGhUc1VCN0tZX20xcHJPcXpZYkNvb3NYN3ZQUGJHSnJVNGZFTU15blJXMGtlbVMyZi02aGhwajl0bzVNOEZhWDRMSEFFclFnUkNIOGZRcE12dERPVjVPVlgtQQ?oc=5
   source: 'Google News: Adaptation & Resilience'
